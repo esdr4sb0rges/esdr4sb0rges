@@ -24,8 +24,6 @@ Em vez de apenas codificar, eu desenvolvo pontes entre **tecnologia e lucrativid
 * **Nos Bastidores (Tecnologia):** Desenvolvimento de sistemas web em **Python & Django**, integração avançada de APIs via **n8n**, e modelagem de banco de dados para análise de performance.
 * **No Palco (Negócios):** Estruturação de funis de captação inteligentes e gestão de tráfego, garantindo que o código se traduza em ROI (Retorno sobre Investimento) para os clientes.
 
-A longo prazo, meu foco é a transição para a **Engenharia da Computação**, a busca pela certificação **Cisco CCNA** para atestar meu domínio em infraestrutura e redes, e a consolidação no mercado corporativo de tecnologia em Santa Catarina.
-
 ## 💻 Stack Tecnológica
 
 <div style="display: inline_block"><br>
